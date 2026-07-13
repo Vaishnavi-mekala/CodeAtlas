@@ -26,7 +26,13 @@ Unlike traditional platforms that focus solely on competitive programming, DSA E
 - **Music Playlist**: Implementing Linked Lists.
 - **LRU Cache**: Advanced System Design challenge.
 
-## 🚀 How to Run
+## 🚀 Live Demo
+
+**[👉 Click here to try DSA Explorer in your browser (Demo via Appetize.io)](YOUR_LINK_HERE)**
+
+*Instructions: To generate your own link, upload the `app-debug.apk` from the `app/build/outputs/apk/debug` folder to [Appetize.io](https://appetize.io).*
+
+## 🚀 How to Run Locally
 
 1. Clone the repository.
 2. Open in Android Studio (Iguana or newer).
